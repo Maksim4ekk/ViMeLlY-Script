@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "complaints@vimelly.tech": {
+      "updates": [
+        {
+          "version": "1.1",
+          "update_link": "https://raw.githubusercontent.com/Maksim4ekk/ViMeLlY-Script/main/vimelly-complaints.xpi",
+          "update_hash": "sha256:c690195b4c936648ceab710a467c8dc4a82878e6c5f4e826343c75d08a6fbcf2"
+        }
+      ]
+    }
+  }
+}
