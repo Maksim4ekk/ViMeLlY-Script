@@ -3,9 +3,9 @@
     "complaints@vimelly.tech": {
       "updates": [
         {
-          "version": "1.1",
+          "version": "1.2",
           "update_link": "https://raw.githubusercontent.com/Maksim4ekk/ViMeLlY-Script/main/vimelly-complaints.xpi",
-          "update_hash": "sha256:c690195b4c936648ceab710a467c8dc4a82878e6c5f4e826343c75d08a6fbcf2"
+          "update_hash": "sha256:cabb7b5eca0dcb5b1b56f6d25b5472f75c9cf5a5316178e79d39a8d0eaa44781"
         }
       ]
     }
